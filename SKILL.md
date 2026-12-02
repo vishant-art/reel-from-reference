@@ -13,14 +13,14 @@ Someone sends a reel and says "make ours like this". This skill turns that into 
 - A faceless brand or founder reel built from stock, archive and graphics.
 - You built a first version and it "does not feel like the reference". Do the teardown now.
 
-For a person talking to camera, use `talking-head-ad-edit` instead. For an animated story ad, use `ai-story-ad-studio`.
+For a person talking to camera, use [`talking-head-ad-edit`](https://github.com/vishant-art/talking-head-ad-edit) instead. For an animated story ad, use [`ai-story-ad-studio`](https://github.com/vishant-art/ai-story-ad-studio).
 
 ## Inputs you need
 
 - The reference video file (download it with yt-dlp if it is public and you are allowed to).
 - The topic, the one point the reel makes, and the call to action.
 - The output shape: **confirm 9:16 (Reels, Shorts) or 16:9 (YouTube) before anything else.** Rebuilding for the other shape later means re-framing every shot.
-- Tools: ffmpeg 4.4+, Python 3, a transcriber with word timestamps (Whisper or similar), a text-to-speech model or a human voice, and a code-based editor (Remotion is what we used) or a timeline editor.
+- Tools: ffmpeg 4.4+ (with ffprobe, which ships with it), Python 3, a transcriber with word timestamps (Whisper or similar), a text-to-speech model or a human voice, and a code-based editor (Remotion is what we used) or a timeline editor.
 
 ## The order matters
 
@@ -55,7 +55,7 @@ Be honest about what you could not measure. If you cannot listen, say audio clai
 - Write the voiceover as one person talking: full sentences that lead into each other. Match the reference's structure (hook, setup, turn, payoff, callback, call to action), not its words.
 - Match its pace. Count the reference's words per minute from the transcript (one storytelling reel we measured ran at about 180) and write to that length.
 - **Verify every fact** against a primary source and keep a fact-notes list with links. Story reels about real people and companies are full of repeated myths. In our build, one well-known claim about who appeared in a famous group photo turned out to be false.
-- Run the script through `plain-english-copy-gate`.
+- Run the script through [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate).
 
 ## Step 3. Voiceover
 
@@ -116,7 +116,7 @@ Visual rules:
 
 - A music bed under everything, ducked under the voice. Licensed music only.
 - Real recorded sound effects, if the reference uses them. Synthesised tones (sine sweeps, generated whooshes) read as a template.
-- Master to about -14 LUFS integrated, true peak under -1 dBTP. `talking-head-ad-edit` has a mix and master script.
+- Master to about -14 LUFS integrated, true peak under -1 dBTP. [`talking-head-ad-edit`](https://github.com/vishant-art/talking-head-ad-edit) has a mix and master script.
 
 ## Step 8. Compare against the reference
 
